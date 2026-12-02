@@ -1,0 +1,5 @@
+erro no HTML: script não está conectado
+erro no JS:  linha 1, no comando (function buscarPost(id)) e na linha 2 a o id e maiuscula (ID).
+erro no JS: linha 14 a palavra titulo esta no portugues e era pra estar no ingles.
+erro JS: linha 3 e 11 esta faltando o comando await
+linha 15: o comando era pra ser "catch(error)"
